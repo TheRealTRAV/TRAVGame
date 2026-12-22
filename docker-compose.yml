@@ -1,0 +1,14 @@
+# Local/dev example: build the image from this repo and run it on http://localhost:3000
+# Usage: docker compose up --build
+services:
+  travgame:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: travgame:dev
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+      NODE_ENV: production
+    restart: unless-stopped
