@@ -1,0 +1,37 @@
+name: Open PR from dev to main
+
+on:
+  push:
+    branches: [dev]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: open-pr-to-main
+  cancel-in-progress: false
+
+jobs:
+  open-pr:
+    name: Ensure dev to main PR
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Create or update dev -> main pull request
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          TITLE="Dev to main"
+          BODY="Automated PR from dev. Approve and merge to deploy production."
+          PR="$(gh pr list --base main --head dev --state open --json number --jq '.[0].number // empty')"
+          if [ -z "$PR" ]; then
+            gh pr create --base main --head dev --title "$TITLE" --body "$BODY"
+          else
+            gh pr edit "$PR" --title "$TITLE" --body "$BODY"
+            echo "Updated existing PR #$PR"
+          fi
