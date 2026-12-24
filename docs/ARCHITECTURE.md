@@ -42,8 +42,9 @@ Environment variables:
 
 - Deployment is **pull-based**: a separate deployer on the target host pulls the image tags from GHCR. This repository intentionally has **no deploy job** in CI.
 - Environments:
-  - Dev: https://dev.travgame.therealalexv.com (`dev` tag)
-  - Prod: https://prod.travgame.therealalexv.com (`prod` tag); apex https://travgame.therealalexv.com
+  - Dev game: https://dev.travgame.therealalexv.com (`dev` tag)
+  - Prod game: https://game.travgame.therealalexv.com (`prod` tag)
+  - Website (apex): https://travgame.therealalexv.com
 - Related public services: AI agent at https://oc.therealalexv.com, plans/reviews at https://plans.therealalexv.com.
 
 ## Future game flow (not implemented in scaffold)

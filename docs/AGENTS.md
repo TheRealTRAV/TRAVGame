@@ -31,5 +31,5 @@ These rules apply to every human or AI agent working in this repository.
 
 ## Public-information boundary
 
-- Allowed in repo/docs: public URLs (`https://travgame.therealalexv.com`, `https://dev.travgame.therealalexv.com`, `https://prod.travgame.therealalexv.com`, `https://oc.therealalexv.com`, `https://plans.therealalexv.com`) and Discord invite `https://discord.gg/HhgppVwr8g`.
+- Allowed in repo/docs: public URLs (`https://travgame.therealalexv.com` website apex, `https://game.travgame.therealalexv.com` production game, `https://dev.travgame.therealalexv.com` development game, `https://oc.therealalexv.com`, `https://plans.therealalexv.com`) and Discord invite `https://discord.gg/HhgppVwr8g`.
 - Never commit internal hostnames, IP addresses, or personal information.
