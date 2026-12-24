@@ -25,9 +25,9 @@ docker compose up --build
 
 | Surface | URL |
 |---|---|
-| Game site | https://travgame.therealalexv.com |
-| Dev | https://dev.travgame.therealalexv.com |
-| Prod | https://prod.travgame.therealalexv.com |
+| Website (apex) | https://travgame.therealalexv.com |
+| Game - production | https://game.travgame.therealalexv.com |
+| Game - development | https://dev.travgame.therealalexv.com |
 | AI agent (OpenCode) | https://oc.therealalexv.com |
 | Plans | https://plans.therealalexv.com |
 | Discord | https://discord.gg/HhgppVwr8g |

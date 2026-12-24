@@ -51,5 +51,5 @@ Scope: the scaffold, its CI/CD, and the future prompt-to-game pipeline. The scaf
 
 ### 6. Privacy and public info
 
-- Only public URLs belong in the repo: `https://travgame.therealalexv.com`, `https://dev.travgame.therealalexv.com`, `https://prod.travgame.therealalexv.com`, `https://oc.therealalexv.com`, `https://plans.therealalexv.com`, and the Discord invite `https://discord.gg/HhgppVwr8g`.
+- Only public URLs belong in the repo: `https://travgame.therealalexv.com` (website apex), `https://game.travgame.therealalexv.com` (production game), `https://dev.travgame.therealalexv.com` (development game), `https://oc.therealalexv.com`, `https://plans.therealalexv.com`, and the Discord invite `https://discord.gg/HhgppVwr8g`.
 - Do not commit internal hostnames, IP addresses, or personal information.
